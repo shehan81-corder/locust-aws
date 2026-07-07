@@ -11,5 +11,8 @@
     "webui:lint": "cd locust/webui && yarn lint",
     "webui:format": "cd locust/webui && yarn format",
     "webui:type-check": "cd locust/webui && yarn type-check"
+  },
+  "dependencies": {
+    "@playwright/mcp": "^0.0.77"
   }
 }
